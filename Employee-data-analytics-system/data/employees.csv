@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,department_id,job_title,salary,joining_date,email
+1,Ravi,Teja,101,Python Developer,45000,2025-01-10,ravi@gmail.com
+2,Arjun,Kumar,102,Data Analyst,50000,2024-06-15,arjun@gmail.com
+3,Sai,Krishna,103,HR Executive,35000,2023-03-20,sai@gmail.com
+4,Pavan,Varma,101,Software Engineer,60000,2022-08-12,pavan@gmail.com
+5,Manoj,Kumar,104,Database Engineer,55000,2024-02-01,manoj@gmail.com
+6,Teja,Reddy,102,Data Engineer,65000,2023-11-05,teja@gmail.com
+7,Kiran,Naidu,103,HR Manager,70000,2021-07-19,kiran@gmail.com
+8,Charan,Das,104,SQL Developer,48000,2025-04-25,charan@gmail.com
+9,Praveen,Rao,101,Backend Developer,58000,2022-12-10,praveen@gmail.com
+10,Ajay,Sharma,102,Junior Analyst,40000,2025-06-01,ajay@gmail.com
